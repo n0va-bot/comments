@@ -1,0 +1,128 @@
+.giscus,
+.giscus-frame {
+    background: #261437 !important;
+    color: #f8eeff !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.giscus .giscus-header,
+.giscus .giscus-footer {
+    background: #3a1b58 !important;
+    border-color: #755896 !important;
+    color: #f8eeff !important;
+}
+
+.giscus a {
+    color: #f3c3ff !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+}
+
+.giscus a:hover {
+    color: #150a21 !important;
+    background: #f3c3ff !important;
+}
+
+.giscus button,
+.giscus .btn {
+    background: linear-gradient(
+        180deg,
+        #f582e8 0%,
+        #ffd9f9 50%,
+        #f582e8 100%
+    ) !important;
+    border: 1px solid #c957ba !important;
+    border-bottom: 3px solid #9c3b8e !important;
+    border-radius: 4px !important;
+    color: #150a21 !important;
+    font-weight: 700 !important;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+    padding: 8px 16px !important;
+    cursor: pointer !important;
+}
+
+.giscus button:hover,
+.giscus .btn:hover {
+    background: linear-gradient(
+        180deg,
+        #ff9cf4 0%,
+        #fff2fd 50%,
+        #ff9cf4 100%
+    ) !important;
+    border-color: #e075d1 !important;
+    border-bottom-color: #b54dab !important;
+    box-shadow: 0 3px 6px rgba(255, 138, 243, 0.4) !important;
+}
+
+.giscus button:active,
+.giscus .btn:active {
+    transform: translateY(2px) !important;
+    border-bottom-width: 1px !important;
+}
+
+.giscus input,
+.giscus textarea,
+.giscus select {
+    background: #1c1327 !important;
+    color: #f8eeff !important;
+    border: 1px solid #755896 !important;
+    border-radius: 4px !important;
+    padding: 8px !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.giscus input:focus,
+.giscus textarea:focus,
+.giscus select:focus {
+    border-color: #ff8af3 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(255, 138, 243, 0.3) !important;
+}
+
+.giscus pre,
+.giscus code {
+    background: #1c1327 !important;
+    color: #f8eeff !important;
+    border: 1px solid #755896 !important;
+}
+
+.giscus .giscus-comment {
+    background: #3a1b58 !important;
+    border: 1px solid #755896 !important;
+    border-radius: 4px !important;
+    margin: 12px 0 !important;
+    padding: 12px !important;
+}
+
+.giscus .giscus-comment-header {
+    background: #4b2270 !important;
+    color: #f8eeff !important;
+    border-bottom: 1px solid #755896 !important;
+    padding: 8px !important;
+    margin: -12px -12px 12px -12px !important;
+}
+
+.giscus .giscus-reaction {
+    background: #3a1b58 !important;
+    border: 1px solid #755896 !important;
+    border-radius: 4px !important;
+}
+
+.giscus .giscus-reaction:hover {
+    background: #4b2270 !important;
+}
+
+.giscus .giscus-pagination button {
+    background: #3a1b58 !important;
+    color: #f8eeff !important;
+    border: 1px solid #755896 !important;
+}
+
+.giscus .giscus-pagination button:hover {
+    background: #4b2270 !important;
+}
+
+.giscus .giscus-pagination button.active {
+    background: #4b2270 !important;
+    border-color: #ff8af3 !important;
+}
